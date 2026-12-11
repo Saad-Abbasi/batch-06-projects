@@ -1,0 +1,21 @@
+
+.container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    height: 400px;
+    width: 400px;
+    background-color: red;
+    transition: background-color 0.5s ease, transform 0.5s ease;
+    
+}
+.box:hover{
+    background-color: blue;
+    cursor: pointer;
+    /* transform: translateX(50px); */
+    transform: translateY(50px);
+    transform: rotate(45deg);
+}

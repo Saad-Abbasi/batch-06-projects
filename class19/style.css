@@ -1,0 +1,32 @@
+
+.container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    height: 400px;
+    width: 400px;
+    background-color: red;
+    transition: background-color 0.5s ease, transform 0.5s ease;
+    animation: boxSpin 1s infinite;
+}
+.box:hover{
+    background-color: blue;
+    cursor: pointer;
+    
+    
+}
+
+
+@keyframes boxSpin {
+
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(720deg);
+  }
+}

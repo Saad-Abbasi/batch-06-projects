@@ -1,0 +1,31 @@
+/* .container{
+    display: flex;
+} */
+
+.container-1{
+    display: flex;
+    justify-content: space-between;
+    align-items: self-start;
+    margin-bottom: 20px;
+}
+.container-2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 300px;
+    margin-bottom: 20px;
+}
+.container-3{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+.box{
+    height: 150px;
+    width: 250px;
+    background-color: red;
+}
+
+.box:nth-child(odd){
+    background-color: skyblue;
+}
