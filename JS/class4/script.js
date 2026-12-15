@@ -10,3 +10,7 @@ marksOfStduents[3] = 99
 console.log(namesOfStduents[0])
 console.log(marksOfStduents[3])
 
+for (let i = 0; i < namesOfStduents.length; i++) {
+    console.log(namesOfStduents[i] + " got " + marksOfStduents[i] + " Marks")
+}
+
