@@ -36,8 +36,10 @@ function submitForm(){
     userName = document.getElementById('name').value
     age = document.getElementById('age').value
     email = document.getElementById('email').value
+    result = document.getElementById('result')
 
     console.log("User Name", userName)
     console.log("Age", age)
     console.log("Email", email)
+    result.innerHTML = "User Name: "+ userName + "<br> Age: "+ age + "<br> Email: "+ email
 }
